@@ -1,0 +1,16 @@
+- Desktop game
+- Multiplayer using xbox controllers
+- Minimum 2 player
+- First player sees effects/masking for the nothing that’s in front of them
+- Generation of track is a function of the first player’s steering
+- Off-road driving is possible but slower
+- First person creates the track behind where they drive
+- Possible mechanic: raising or lowering track
+- Possible aiming for the ammo rather than just pushing it forward in front of the vehicle 
+- Possible powerup – pass through vehicles (no collision)
+- Winning decision by either time or point value (each section of map is worth x amount of points, trying to get to certain point value)
+- Possible: driving over someone else’s track wins you their points (takes their points from them)
+- Confined racing space – giant square
+- Split screen
+- 4 maximum players
+- Using Unreal Engine
