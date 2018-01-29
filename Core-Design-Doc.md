@@ -12,4 +12,5 @@
   * items
   * physics
 * Art Style – Toon style
+  * Colorful – Bright, not neon
 * Game Development Visual
