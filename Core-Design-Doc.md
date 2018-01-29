@@ -17,7 +17,9 @@
     * Boost pads / tiles
     * Cars can drive off track, will just be much slower
     * Barricades / random obstacles (for everyone behind 1st place)
-  * items
+    * Divided track into pieces – not all parts of the track will be "captured" if the entire road is not driven over
+  * Items
+    * Generate powerups / items every little bit of distance
   * physics
 * Art Style – Toon style
   * Colorful – Bright, not neon
