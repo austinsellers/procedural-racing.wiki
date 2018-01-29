@@ -20,6 +20,7 @@
 - Particle explosion on ground in front of first player where track is being created (sparkles)
 - Certain amount of time allowed off of the track or something bad happens (explosion)
 - Can only have 2 items/powerups at any given time (except the invincibility which takes up both spaces)
+- Different vehicles have different handling (e.g., bikes vs cars)
 
 # Possible items / powerups
 - Determining the way the first player is able to generate the track
