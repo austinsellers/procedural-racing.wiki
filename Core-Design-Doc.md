@@ -5,7 +5,7 @@
   * Platform
   * Out of scope / limitations
 * Game Systems
-  * cars
+  * Cars
     * Begin with one, fine-tune, then move forward with more later
     * Drifting
     * Slip-streams / drafting
@@ -13,6 +13,9 @@
     * Near same speed for different cars, different accelerations
   * World Generation
     * Randomly generated items that can be used as barricades in the generated tracks
+    * Constrained world – big box
+       * Test different sized worlds until we find one that works with the gameplay
+    * Generated items are already there at the start of the game (trees, hills, etc.)
   * Track Generation
     * Boost pads / tiles
     * Cars can drive off track, will just be much slower
