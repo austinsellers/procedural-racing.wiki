@@ -9,8 +9,9 @@
   * world generation
   * track generation
   * items
-  * items
   * physics
 * Art Style – Toon style
   * Colorful – Bright, not neon
+  * Setting
+    * Trees, lamp-posts, hills
 * Game Development Visual
