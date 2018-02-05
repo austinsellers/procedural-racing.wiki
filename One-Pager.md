@@ -24,8 +24,8 @@ race is in charge of generating the track for the rest of the racers to follow.
 Each piece of track generated gets a racer closer to the point goal to win the
 game. Racers not in first use pickups to reach the first place position and
 generate track. Pickups may be powerups to boost a racer forward or items to
-throw at other racers. Even without pickups, racers can take advantage of
-slipstreams to overtake opponents.
+throw at other racers. Racers can hold up to two items at a time. Even without
+pickups, racers can take advantage of slipstreams to overtake opponents.
 
 Track Trace is highly competitive and racers will frequently change position.
 Existing track from other racers can be captured by the leader by driving over
