@@ -152,6 +152,9 @@ track, the points that were given to the original player are stolen from them
 and given to the current leader. That track then becomes owned by the current
 leader.
 
+Random pieces of the track will be generated with boost tiles that players can
+drive over and speed up.
+
 ## Items / Powerups
 
 * Each player will have two slots for Item pick-ups. When an item is used, the
