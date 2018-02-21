@@ -29,24 +29,42 @@ Technical Design Document
 
 ## Technical Goals
 
-(Seamless, fun gameplay unlike anything else?)
+* User-friendly interface
+* Bouncy physics (cartoonish)
+* Car acceleration – gradual, realistic
+* Engine noises (realistic car sounds)
+* Ambient background music – themed according to map
+* Procedurally generated track (first player creates the track)
+* Procedurally generated world
+* Consistent items / powerups
+* Minimap
+* Scoring system
 
 ## System Requirements
 
 (No idea what system requirements we are going to have at the end.) (Something
 about controllers?)
 
+* Xbox controller
+* Keyboard
+* Initially ported to desktop
+
 ## Technical Risks
 
-(Stuff that could feasibly go wrong)
+* Physics could be wonky
+* Competitive balance – ensuring players have equal opportunity to points
+* Items could behave erratically (some are physics-based)
 
 ## Third Party Tools
 
-(Unreal Engine) (Model creation tools) (Music creation tools)
+* Unreal Engine 4
+* Blender
+* ProTools
 
 ## Version Control
 
-(Git hub stuff here)
+* Git
+* GitHub (issues, PRs)
 
 # Game Play
 
