@@ -3,7 +3,7 @@ Welcome to the procedural-racing wiki!
 * [One Pager](https://github.com/austinsellers/procedural-racing/wiki/One-Pager)
 * One Pager (w/ style)
 * [Concept Design Document](https://github.com/austinsellers/procedural-racing/wiki/Concept-Design-Document)
-* [Art Bible](https://ee4859art4059.slack.com/files/U91RX8E1Z/F9CTBM6PP/track_trace_art_bible.docx)
+* [Art Bible](https://slack-files.com/files-pri-safe/T8ZV37LV7-F9DKLASJ2/art_bible_procedural_racing.pdf?c=1519249635-fd2bc7481a85fde2309b679cbd9f2e48bf7c78af)
 * [Technical Design Document](https://github.com/austinsellers/procedural-racing/wiki/Technical-Design-Document)
 
 Some reference links:
