@@ -20,9 +20,9 @@
 
 # Design History
 
-## Version (number) (Date)
+## Version 0.01 February 28, 2018
 
-Summary of changes that were made between last version and this version.
+Game play demo to showcase general idea of game.
 
 # Overview
 
