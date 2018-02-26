@@ -70,21 +70,21 @@ about controllers?)
 
 ## Structures / Objects
 
-(Talk about the models and use of obstacles and car objects)
+The map will be littered with obstacles for the players to race around. These obstacles might include buildings, hills, and towers. The obstacles are randomly generated each game.
 
 ## Physics
 
-(Talk about the physics of the cars and the world)
+The car's driving will be tuned to allow for drifting and speed boosts on the track. When the car is not on track, it will move slower.
 
 ## Collision
 
-(Talk about box colliders on the cars and obstacles)
+Cars may collide with other cars and other objects in the map. Additionally, powerups and items are given to players to hit and sabotage other players.
 
 ## Player Actions
 
 ### Movement
 
-(Controls for movement)
+Cars have brakes, acceleration, and directional movement. 
 
 ### Item Use
 
