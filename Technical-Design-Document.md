@@ -149,6 +149,16 @@ There are different themes for the map. Each theme will have its own proprietary
   * Multiplayer
 
 * Milestone 1
+  * UI for score and items
+    * Support for 2 items rather than 1 item per player
   * Track generation – fixup – instead of generating more objects, use spline (curves)
+  * Stealing track
   * Finalize car physics
+    * Work on car collision
   * Models for car and obstacles
+
+* Milestone 2
+  * Minimap
+  * More items (from above list)
+  * Different themes for maps
+  * Start screen, pause menu, win screen
